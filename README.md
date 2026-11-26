@@ -5,11 +5,7 @@
 A Java Swing desktop application and NLP/heuristic extraction engine that automatically identifies **MITRE ATT&CK Enterprise techniques**, **Indicators of Compromise (IOCs)**, and **Kill-Chain coverage** from unstructured Cyber Threat Intelligence (CTI) reports.
 
 ## Team
-- Mayookh A (`AP25110070193`)
-- Shruti Semwal (`AP25110070293`)
-- Paras Singh (`AP25110070944`)
 - Shambhavi Shree (`AP25110070916`)
-- Kanish Kumar (`AP25110070017`)
 
 ## Features
 - **MITRE ATT&CK Extraction Engine** (`MitreExtractionEngine.java`):
