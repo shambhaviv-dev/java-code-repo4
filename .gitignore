@@ -1,0 +1,15 @@
+# Compiled Java bytecode
+out/
+*.class
+*.jar
+
+# IDE / OS metadata
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# User-exported outputs
+extracted_mitre_techniques.csv
+mitre_navigator_layer.json
